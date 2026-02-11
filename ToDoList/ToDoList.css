@@ -1,0 +1,75 @@
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+#heading
+{
+    text-align: center;
+    margin-top: 150px;
+    font-weight: bold;
+    font-size: 50px;
+}
+#sub_heading
+{
+    margin-top: 50px;
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+#text_input
+{
+   font-size: 30px;
+   border-radius: 20px;
+   padding: 10px;
+}
+#button
+{
+    background-color: rgb(9, 180, 9);
+    padding: 15px;
+    cursor: pointer;
+    font-size: 17px;
+    border-radius: 20px;
+    border: 0;
+    color: white;
+    font-weight: bold;
+    margin: 0 10 px;
+}
+#to_do
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 500px;
+    padding: 20px;
+    border: 2px solid black;
+    margin: 20px auto;
+    display: none;
+    font-size: 30px;
+}
+#close-button
+{
+    background-color: rgb(200, 9, 9);
+    padding: 10px;
+    cursor: pointer;
+    font-size: 17px;
+    border-radius: 20px;
+    border: 0;
+    color: white;
+    font-weight: bold;
+    margin: 0 10 px;
+    display: none;
+}
+.task-item {
+    display: flex;
+    align-items: center;
+    gap: 10px; 
+    padding: 8px;
+}
+
+.task-item::before {
+    content: "•"; 
+    font-weight: bold;
+    color: black; 
+}
